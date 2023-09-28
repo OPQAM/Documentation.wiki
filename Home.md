@@ -5,4 +5,4 @@ This project contains documentation files. You can find detailed documentation i
 
 ## Documents
 
-- [Tmux Study Guide](https://github.com/OPQAM/Documentation/wiki/tmuxForStudy)
+- [Tmux Study Guide](https://github.com/OPQAM/Documentation/blob/master/tmuxForStudy.md)
